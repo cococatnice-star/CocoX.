@@ -1,0 +1,14 @@
+[
+ {"capability": "code", "source": "CocoX-friends-dms.zip (TanStack Start)", "outcome": "copied into this project", "status": "verified", "next_action": "none"},
+ {"capability": "schema", "source": "user's Supabase: messages, message_reports, profiles, friendships, direct_messages", "outcome": "kept on the user's Supabase (anonymous sign-in app); SQL files kept in supabase/", "status": "verified", "next_action": "none"},
+ {"capability": "records", "source": "user's Supabase", "outcome": "stay in place, no export needed", "status": "accepted", "next_action": "none"},
+ {"capability": "auth identities", "source": "Supabase anonymous sessions", "outcome": "preserved on the same Supabase project", "status": "verified", "next_action": "none"},
+ {"capability": "authorization", "source": "RLS in supabase/*.sql", "outcome": "preserved", "status": "accepted", "next_action": "none"},
+ {"capability": "uploaded file bytes", "source": "avatars stored inline in profiles", "outcome": "none needed", "status": "accepted", "next_action": "none"},
+ {"capability": "external providers", "source": "OpenRouter (CocoX AI), Wisp relays (proxy), Google Fonts", "outcome": "preserved", "status": "pending", "next_action": "user adds OPENROUTER_API_KEY secret"},
+ {"capability": "public endpoints", "source": "POST /api/ai", "outcome": "preserved; idk.env file loader removed", "status": "pending", "next_action": "verify once the key is set"},
+ {"capability": "callbacks/webhooks/schedules", "source": "none detected", "outcome": "none needed", "status": "accepted", "next_action": "none"},
+ {"capability": "secrets", "source": "OPENROUTER_API_KEY", "outcome": "project secret", "status": "pending", "next_action": "user adds it"},
+ {"capability": "cutover", "source": "previous host", "outcome": "publish from Lovable when ready", "status": "pending", "next_action": "user publishes"},
+ {"capability": "verification", "source": "-", "outcome": "browser check with two users", "status": "verified", "next_action": "none"}
+]
